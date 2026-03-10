@@ -1,0 +1,290 @@
+/* ============================================
+   ESTILOS - PAYMENTCONFIRMATION.CSS
+   ============================================ */
+
+.confirmation-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.confirmation-modal {
+  background: white;
+  border-radius: 20px;
+  max-width: 500px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 40px 30px;
+  text-align: center;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  animation: slideUp 0.4s ease;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Ícone de sucesso */
+.confirmation-success-icon {
+  margin-bottom: 20px;
+}
+
+.success-circle {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(135deg, #00c6ff, #00ff88);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  animation: scaleIn 0.5s ease 0.2s both;
+}
+
+@keyframes scaleIn {
+  from {
+    transform: scale(0);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+.success-circle span {
+  font-size: 40px;
+  color: white;
+  font-weight: bold;
+}
+
+/* Título */
+.confirmation-title {
+  font-size: 28px;
+  color: #333;
+  margin: 0 0 8px 0;
+}
+
+.confirmation-subtitle {
+  font-size: 16px;
+  color: #666;
+  margin: 0 0 25px 0;
+}
+
+/* Número do pedido */
+.confirmation-pedido {
+  background: linear-gradient(135deg, #f5f7fa 0%, #e8ecf1 100%);
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.pedido-label {
+  font-size: 13px;
+  color: #666;
+}
+
+.pedido-numero {
+  font-size: 24px;
+  font-weight: bold;
+  color: #0072ff;
+  font-family: monospace;
+  letter-spacing: 2px;
+}
+
+/* Produto */
+.confirmation-produto {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px;
+  background: #f9f9f9;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.confirmation-produto img {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.produto-detalhes h3 {
+  font-size: 16px;
+  color: #333;
+  margin: 0 0 5px 0;
+  text-align: left;
+}
+
+.produto-categoria {
+  font-size: 13px;
+  color: #666;
+  margin: 0;
+  text-align: left;
+}
+
+/* Pagamento */
+.confirmation-pagamento {
+  background: linear-gradient(135deg, #e8f4ff 0%, #d4eeff 100%);
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.confirmation-pagamento h3 {
+  font-size: 14px;
+  color: #333;
+  margin: 0 0 15px 0;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.pagamento-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.pagamento-row:last-child {
+  border-bottom: none;
+}
+
+.row-label {
+  color: #666;
+  font-size: 14px;
+}
+
+.row-value {
+  color: #333;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.row-value.valor-total {
+  font-size: 18px;
+  font-weight: bold;
+  color: #0072ff;
+}
+
+/* Vendedor */
+.confirmation-vendedor {
+  text-align: left;
+  margin-bottom: 25px;
+}
+
+.confirmation-vendedor h3 {
+  font-size: 14px;
+  color: #333;
+  margin: 0 0 12px 0;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.vendedor-info-card {
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.vendedor-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 0;
+}
+
+.vendedor-row:first-child {
+  margin-bottom: 5px;
+}
+
+.vendedor-icon {
+  font-size: 18px;
+}
+
+.vendedor-nome {
+  font-size: 16px;
+  font-weight: bold;
+  color: #333;
+}
+
+.vendedor-label {
+  font-size: 13px;
+  color: #666;
+}
+
+.vendedor-documento {
+  font-family: monospace;
+  font-size: 13px;
+  color: #555;
+}
+
+.vendedor-local {
+  font-size: 13px;
+  color: #555;
+}
+
+/* Mensagem */
+.confirmation-mensagem {
+  font-size: 13px;
+  color: #888;
+  line-height: 1.5;
+  margin: 0 0 25px 0;
+  padding: 15px;
+  background: #fffde7;
+  border-radius: 8px;
+  border-left: 4px solid #ffc107;
+}
+
+/* Botão */
+.btn-voltar-home {
+  width: 100%;
+  padding: 16px;
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-voltar-home:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(0, 198, 255, 0.4);
+}
+
+/* Responsividade */
+@media (max-width: 480px) {
+  .confirmation-modal {
+    padding: 30px 20px;
+  }
+  
+  .confirmation-title {
+    font-size: 24px;
+  }
+  
+  .pedido-numero {
+    font-size: 20px;
+  }
+}

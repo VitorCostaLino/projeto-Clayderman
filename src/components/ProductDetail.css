@@ -1,0 +1,288 @@
+/* ============================================
+   ESTILOS - PRODUCTDETAIL.CSS
+   ============================================ */
+
+.product-detail-modal {
+  position: relative;
+  background: white;
+  border-radius: 16px;
+  max-width: 900px;
+  width: 95%;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.detail-fechar {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  background: rgba(0, 0, 0, 0.1);
+  border: none;
+  font-size: 28px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+  color: #333;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.detail-fechar:hover {
+  background: rgba(0, 0, 0, 0.2);
+  transform: scale(1.1);
+}
+
+.product-detail-container {
+  display: flex;
+  flex-direction: column;
+}
+
+@media (min-width: 768px) {
+  .product-detail-container {
+    flex-direction: row;
+  }
+}
+
+/* Imagem do produto */
+.product-detail-imagem {
+  position: relative;
+  flex: 1;
+  min-height: 300px;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+.product-detail-imagem img {
+  width: 100%;
+  height: 100%;
+  min-height: 300px;
+  object-fit: cover;
+  border-radius: 16px 16px 0 0;
+}
+
+@media (min-width: 768px) {
+  .product-detail-imagem {
+    min-height: 500px;
+  }
+  
+  .product-detail-imagem img {
+    border-radius: 16px 0 0 16px;
+    min-height: 500px;
+  }
+}
+
+.detail-badge {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.badge-novo {
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  color: white;
+}
+
+.badge-usado {
+  background: linear-gradient(135deg, #ff9966, #ff5e62);
+  color: white;
+}
+
+/* Informações do produto */
+.product-detail-info {
+  flex: 1;
+  padding: 30px;
+}
+
+.detail-header {
+  margin-bottom: 20px;
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 20px;
+}
+
+.detail-titulo {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 10px;
+  line-height: 1.3;
+}
+
+.detail-preco {
+  font-size: 32px;
+  font-weight: bold;
+  color: #00c6ff;
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.detail-categoria {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.categoria-label {
+  color: #666;
+  font-weight: 500;
+}
+
+.categoria-valor {
+  background: #f0f8ff;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  color: #0072ff;
+}
+
+.detail-descricao {
+  margin-bottom: 20px;
+}
+
+.detail-descricao h3 {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.detail-descricao p {
+  color: #666;
+  line-height: 1.6;
+}
+
+.detail-localizacao {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px;
+  background: #f9f9f9;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.localizacao-icon {
+  font-size: 20px;
+}
+
+.localizacao-texto {
+  color: #555;
+  font-weight: 500;
+}
+
+/* Informações do vendedor */
+.detail-vendedor {
+  background: linear-gradient(135deg, #f5f7fa 0%, #e8ecf1 100%);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  border: 1px solid #e0e0e0;
+}
+
+.detail-vendedor h3 {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.vendedor-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.vendedor-nome {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #333;
+}
+
+.vendedor-icon {
+  font-size: 24px;
+}
+
+.vendedor-documento {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.documento-label {
+  color: #666;
+  font-size: 14px;
+}
+
+.documento-valor {
+  color: #555;
+  font-weight: 500;
+  font-family: monospace;
+  background: white;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.vendedor-endereco {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #666;
+  font-size: 14px;
+}
+
+.endereco-icon {
+  font-size: 16px;
+}
+
+/* Botão de compra */
+.btn-comprar-detalhes {
+  width: 100%;
+  padding: 16px;
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.btn-comprar-detalhes:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(0, 198, 255, 0.4);
+}
+
+/* Responsividade */
+@media (max-width: 767px) {
+  .product-detail-info {
+    padding: 20px;
+  }
+  
+  .detail-titulo {
+    font-size: 20px;
+  }
+  
+  .detail-preco {
+    font-size: 28px;
+  }
+}

@@ -1,0 +1,157 @@
+/**
+ * ============================================
+ * ESTILOS DO COMPONENTE FILTERS
+ * ============================================
+ */
+
+.filters-container {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  margin-bottom: 24px;
+}
+
+/* Barra de busca */
+.search-box {
+  position: relative;
+  margin-bottom: 16px;
+}
+
+.search-icon {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.2rem;
+}
+
+.search-input {
+  width: 100%;
+  padding: 14px 40px 14px 48px;
+  border: 2px solid #e0e0e0;
+  border-radius: 12px;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+  background: #fafafa;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #00d9ff;
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgba(0, 217, 255, 0.1);
+}
+
+.search-input::placeholder {
+  color: #aaa;
+}
+
+.search-clear {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 28px;
+  height: 28px;
+  border: none;
+  background: #f0f0f0;
+  border-radius: 50%;
+  font-size: 1.2rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #666;
+  transition: all 0.2s ease;
+}
+
+.search-clear:hover {
+  background: #ff4444;
+  color: #ffffff;
+}
+
+/* Linha de filtros */
+.filters-row {
+  display: flex;
+  gap: 12px;
+  align-items: flex-end;
+  flex-wrap: wrap;
+}
+
+/* Grupo de filtro */
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+  min-width: 150px;
+}
+
+.filter-group label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.filter-select {
+  padding: 10px 14px;
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  background: #fafafa;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.filter-select:focus {
+  outline: none;
+  border-color: #00d9ff;
+  background: #ffffff;
+}
+
+/* Botão limpar */
+.btn-limpar {
+  padding: 10px 16px;
+  border: none;
+  background: #fff0f0;
+  color: #ff4444;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.btn-limpar:hover {
+  background: #ffe0e0;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .filters-row {
+    flex-direction: column;
+  }
+
+  .filter-group {
+    width: 100%;
+  }
+
+  .btn-limpar {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .filters-container {
+    padding: 16px;
+  }
+
+  .search-input {
+    padding: 12px 36px 12px 40px;
+    font-size: 0.9rem;
+  }
+}

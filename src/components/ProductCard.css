@@ -1,0 +1,220 @@
+/**
+ * ============================================
+ * ESTILOS DO COMPONENTE PRODUCTCARD
+ * ============================================
+ */
+
+.product-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  border: 2px solid transparent;
+  cursor: pointer;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+.card-novo {
+  border-color: #00d9ff;
+}
+
+.card-usado {
+  border-color: #ffa500;
+}
+
+/* Badge de condição */
+.card-badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  z-index: 2;
+}
+
+.badge-novo {
+  background: linear-gradient(135deg, #00d9ff 0%, #00ff88 100%);
+  color: #1a1a2e;
+}
+
+.badge-usado {
+  background: linear-gradient(135deg, #ffa500 0%, #ff6b6b 100%);
+  color: #ffffff;
+}
+
+/* Imagem do produto */
+.card-imagem {
+  width: 100%;
+  height: 160px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+.card-imagem img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover .card-imagem img {
+  transform: scale(1.05);
+}
+
+/* Header do card */
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.card-icon {
+  font-size: 1.5rem;
+}
+
+.card-categoria {
+  color: #666;
+  font-size: 0.85rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Título */
+.card-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin: 0;
+  line-height: 1.3;
+}
+
+/* Preço */
+.card-preco {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #00d9ff;
+  text-shadow: 0 2px 10px rgba(0, 217, 255, 0.3);
+}
+
+/* Descrição */
+.card-descricao {
+  color: #666;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  margin: 0;
+  flex-grow: 1;
+}
+
+/* Localização */
+.card-localizacao {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #888;
+  font-size: 0.85rem;
+}
+
+.localizacao-icon {
+  font-size: 1rem;
+}
+
+/* Botão Ver Detalhes */
+.btn-ver-detalhes {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #00d9ff 0%, #0072ff 100%);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 5px;
+}
+
+.btn-ver-detalhes:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 198, 255, 0.4);
+}
+
+/* Botões de ação */
+.card-acoes {
+  display: flex;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid #eee;
+}
+
+.card-acoes button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.btn-editar {
+  background: #f0f0f0;
+  color: #333;
+}
+
+.btn-editar:hover {
+  background: #e0e0e0;
+  transform: scale(1.02);
+}
+
+.btn-excluir {
+  background: #fff0f0;
+  color: #ff4444;
+}
+
+.btn-excluir:hover {
+  background: #ffe0e0;
+  transform: scale(1.02);
+}
+
+/* Responsividade */
+@media (max-width: 480px) {
+  .product-card {
+    padding: 16px;
+  }
+
+  .card-title {
+    font-size: 1.1rem;
+  }
+
+  .card-preco {
+    font-size: 1.25rem;
+  }
+
+  .card-acoes {
+    flex-direction: column;
+  }
+  
+  .card-imagem {
+    height: 140px;
+  }
+}

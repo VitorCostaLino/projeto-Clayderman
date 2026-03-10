@@ -1,0 +1,408 @@
+/* ============================================
+   ESTILOS - PAYMENTSCREEN.CSS
+   ============================================ */
+
+.payment-modal {
+  position: relative;
+  background: white;
+  border-radius: 16px;
+  max-width: 600px;
+  width: 95%;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.payment-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 25px;
+  border-bottom: 1px solid #eee;
+}
+
+.payment-header h2 {
+  font-size: 22px;
+  color: #333;
+  margin: 0;
+}
+
+.payment-fechar {
+  background: #f0f0f0;
+  border: none;
+  font-size: 24px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  cursor: pointer;
+  color: #666;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.payment-fechar:hover {
+  background: #e0e0e0;
+  transform: scale(1.1);
+}
+
+.payment-content {
+  padding: 25px;
+}
+
+/* Resumo do produto */
+.payment-produto {
+  display: flex;
+  gap: 15px;
+  padding: 15px;
+  background: linear-gradient(135deg, #f5f7fa 0%, #e8ecf1 100%);
+  border-radius: 12px;
+  margin-bottom: 25px;
+}
+
+.payment-produto img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.produto-info h3 {
+  font-size: 16px;
+  color: #333;
+  margin: 0 0 5px 0;
+}
+
+.produto-info .vendedor-nome {
+  font-size: 13px;
+  color: #666;
+  margin: 0;
+}
+
+/* Métodos de pagamento */
+.payment-methods h3 {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.method-options {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.method-btn {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  padding: 15px 10px;
+  background: white;
+  border: 2px solid #e0e0e0;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.method-btn:hover {
+  border-color: #00c6ff;
+}
+
+.method-btn.active {
+  border-color: #00c6ff;
+  background: linear-gradient(135deg, #e8f4ff 0%, #d4eeff 100%);
+}
+
+.method-icon {
+  font-size: 28px;
+}
+
+.method-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+}
+
+.method-badge {
+  font-size: 10px;
+  background: #00c6ff;
+  color: white;
+  padding: 2px 6px;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+/* Detalhes do pagamento */
+.payment-details {
+  margin-bottom: 25px;
+}
+
+/* PIX */
+.pix-payment {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.pix-qrcode {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.qrcode-placeholder {
+  text-align: center;
+}
+
+.qrcode-box {
+  width: 180px;
+  height: 180px;
+  background: white;
+  border: 2px solid #333;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.qrcode-svg {
+  width: 150px;
+  height: 150px;
+}
+
+.qrcode-text {
+  color: #666;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.pix-info {
+  text-align: center;
+  width: 100%;
+}
+
+.pix-chave {
+  font-size: 14px;
+  color: #666;
+  margin: 0 0 8px 0;
+}
+
+.pix-chave-valor {
+  background: #f5f5f5;
+  padding: 12px;
+  border-radius: 8px;
+  font-family: monospace;
+  font-size: 14px;
+  color: #333;
+  word-break: break-all;
+  border: 1px dashed #ccc;
+}
+
+.pix-instrucao {
+  font-size: 12px;
+  color: #888;
+  margin-top: 12px;
+}
+
+/* Cartão */
+.cartao-payment {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.cartao-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-grupo {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.form-grupo label {
+  font-size: 13px;
+  color: #555;
+  font-weight: 500;
+}
+
+.form-grupo input {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.form-grupo input:focus {
+  outline: none;
+  border-color: #00c6ff;
+  box-shadow: 0 0 0 3px rgba(0, 198, 255, 0.1);
+}
+
+.form-grupo input.input-erro {
+  border-color: #ff4757;
+}
+
+.erro-msg {
+  font-size: 12px;
+  color: #ff4757;
+}
+
+.form-linha {
+  display: flex;
+  gap: 15px;
+}
+
+.form-linha .form-grupo {
+  flex: 1;
+}
+
+/* Parcelas */
+.parcelas-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.parcelas-section label {
+  font-size: 13px;
+  color: #555;
+  font-weight: 500;
+}
+
+.parcelas-select {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  background: white;
+  cursor: pointer;
+}
+
+.parcelas-select:focus {
+  outline: none;
+  border-color: #00c6ff;
+}
+
+/* Boleto */
+.boleto-payment {
+  text-align: center;
+  padding: 30px;
+}
+
+.boleto-info p {
+  color: #666;
+  margin: 0;
+}
+
+.boleto-vencimento {
+  font-size: 14px;
+  color: #ff6b6b !important;
+  margin-top: 10px !important;
+  font-weight: 500;
+}
+
+/* Total */
+.payment-total {
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+}
+
+.total-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  color: #666;
+  font-size: 14px;
+}
+
+.total-row.final {
+  border-top: 2px solid #ddd;
+  margin-top: 8px;
+  padding-top: 15px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #333;
+}
+
+.total-row.juros {
+  color: #ff6b6b;
+}
+
+.total-row.desconto {
+  color: #00c6ff;
+}
+
+/* Botão confirmar */
+.btn-confirmar {
+  width: 100%;
+  padding: 16px;
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.btn-confirmar:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(0, 198, 255, 0.4);
+}
+
+.btn-confirmar:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.btn-confirmar.processando {
+  background: linear-gradient(135deg, #6c757d, #495057);
+}
+
+.spinner {
+  width: 18px;
+  height: 18px;
+  border: 2px solid white;
+  border-top-color: transparent;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Responsividade */
+@media (max-width: 480px) {
+  .method-options {
+    flex-direction: column;
+  }
+  
+  .form-linha {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .payment-produto {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+}
